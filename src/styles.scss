@@ -35,7 +35,10 @@ $tajniacy-theme: mat.define-dark-theme((
 
 /* You can add global styles to this file, and also import other style files */
 
-html, body { height: 100vh; }
+html, body {
+  height: 100vh; // fallback for browsers without dvh
+  height: 100dvh; // visible area, so the board fits with the browser bar shown
+}
 body { 
   margin: 0; 
   font-family: 'Lato', sans-serif;
